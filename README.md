@@ -146,3 +146,12 @@ Operation REVIVAL and adapting Bloodright as a Clan Partnership Campaign and the
 11.0	The Buzz Killers - 
 	A lore-adjacent tribute to my son and his love of the Wasp 
 
+
+##AI Use Note
+
+My mods use AI in some way, as noted below:
++ Art: Exisiting BattleTech art is used where ever possible, as is other art I create myself. Only where those two points cannot cover a mod's needs are AI art assets used. 
++ Creative Writing:: None. I do all of my own writing, though AI is sometimes used to assemble my prewritten text elements into larger combinations for me.
++ Music and Audio: No.
++ Video: No.
++ Code: AI invloved.
