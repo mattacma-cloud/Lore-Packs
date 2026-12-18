@@ -1,0 +1,22 @@
+{
+    "id" : "castDef_Davion_Margret_Plourde",
+    "internalName" : "Davion_Margret_Plourde",
+    "firstName" : "Margret",
+    "lastName" : "Plourde",
+    "callsign" : "",
+    "rank" : "Captain",
+    "gender" : "Female",
+    "factionID" : "Davion",
+    "sgCharType" : "UNSET",
+    "showRank" : true,
+    "showFirstName" : true,
+    "showCallsign" : false,
+    "showLastName" : true,
+    "defaultEmotePortrait" : {
+        "emote" : "Default",
+        "portraitAssetPath" : "../../Mods/Lore_Pack_4SW/portraits/guiTxrPort_Margret_Plourde.png"
+    },
+    "emotePotraitList" : [
+        
+    ]
+}

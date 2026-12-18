@@ -1,0 +1,118 @@
+{
+  "Description": {
+    "Id": "FE-4W-RAT-25-open",
+    "Name": "12th Vegan Rangers - Delta Regiment Priority Contract Available",
+    "Details": "Colonel Nelson requests our presence on [[DM.SystemDefs[starsystemdef_Wei],Wei]] for the next phase of Operation RAT to assist the 12th Vegan Rangers - Delta Regiment.",
+    "Icon": "uixTxrTimeLine_ComStarNewsBureau.png"
+  },
+  "Scope": "Company",
+  "Weight": 0,
+  "Requirements": {
+    "Scope": "Company",
+    "RequirementTags": {
+      "items": [
+        "fp_finished_MercRelations4_success",
+        "MercRelations5_DateOk"
+      ],
+      "tagSetSourceFile": "Tags/CompanyTags"
+    },
+    "ExclusionTags": {
+      "items": [
+        "event_MercRelations5_open_seen",
+        "fp_finished_MercRelations5_success",
+        "MercRelations5_closed",
+        "timeline_3029_06_24"
+      ],
+      "tagSetSourceFile": "Tags/CompanyTags"
+    },
+    "RequirementComparisons": []
+  },
+  "AdditionalRequirements": [],
+  "AdditionalObjects": [],
+  "Options": [
+    {
+      "Description": {
+        "Id": "outcome_0",
+        "Name": "Accept the Offer",
+        "Details": "The contract to serve alongside the 12th Vegan Rangers - Delta Regiment is now available in the Wei system.",
+        "Icon": ""
+      },
+      "RequirementList": [],
+      "ResultSets": [
+        {
+          "Description": {
+            "Id": "outcome_0_0",
+            "Name": "Operation RAT - Wave 5: Deployment to Wei",
+            "Details": "The contract to serve alongside the 12th Vegan Rangers - Delta Regiment is now available in the Wei system.",
+            "Icon": ""
+          },
+          "Weight": 100,
+          "Results": [
+            {
+              "Scope": "Company",
+              "Requirements": null,
+              "AddedTags": {
+                "items": [
+                  "event_MercRelations5_open_seen",
+                  "MercRelations5_Active",
+                  "MercRelations5_DateOk"
+                ],
+                "tagSetSourceFile": "Tags/CompanyTags"
+              },
+              "RemovedTags": {
+                "items": null,
+                "tagSetSourceFile": ""
+              },
+              "Stats": null,
+              "Actions": null,
+              "ForceEvents": null,
+              "TemporaryResult": false,
+              "ResultDuration": 0
+            },
+            {
+              "Scope": "Company",
+              "Requirements": null,
+              "AddedTags": {
+                "items": null,
+                "tagSetSourceFile": ""
+              },
+              "RemovedTags": {
+                "items": null,
+                "tagSetSourceFile": ""
+              },
+              "Stats": null,
+              "Actions": [
+                {
+                  "Type": "System_AddFlashpoint",
+                  "value": "fp_lp4sw_MercRelations5",
+                  "valueConstant": null,
+                  "additionalValues": [
+                    "starsystemdef_Wei"
+                  ]
+                }
+              ],
+              "ForceEvents": null,
+              "TemporaryResult": false,
+              "ResultDuration": 0
+            }
+          ]
+        }
+      ],
+      "Requirements": {
+        "Scope": "Company",
+        "RequirementTags": {
+          "items": null,
+          "tagSetSourceFile": ""
+        },
+        "ExclusionTags": {
+          "items": null,
+          "tagSetSourceFile": ""
+        },
+        "RequirementComparisons": []
+      }
+    }
+  ],
+  "PublishState": "PUBLISHED",
+  "ValidationState": "UNTESTED",
+  "EventType": "NORMAL"
+}

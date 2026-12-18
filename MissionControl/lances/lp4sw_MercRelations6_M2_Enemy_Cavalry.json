@@ -1,0 +1,8 @@
+{
+  "lanceKey": "lp4sw_MercRelations6_M2_Enemy_Cavalry",
+  "lanceDefId": "lancedef_mech_d4_dynamic_lightMedCavalry",
+  "lanceDifficultyAdjustment": 0,
+  "spawnEffectTags": {
+    "items": []
+  }
+}

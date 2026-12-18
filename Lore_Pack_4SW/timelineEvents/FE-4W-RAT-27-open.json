@@ -1,0 +1,118 @@
+{
+  "Description": {
+    "Id": "FE-4W-RAT-27-open",
+    "Name": "12th Vegan Rangers - Delta Regiment Priority Contract Available",
+    "Details": "Colonel Nelson requests our presence on [[DM.SystemDefs[starsystemdef_Palos],Palos]] for the next phase of Operation RAT to assist the 12th Vegan Rangers - Delta Regiment.",
+    "Icon": "uixTxrTimeLine_ComStarNewsBureau.png"
+  },
+  "Scope": "Company",
+  "Weight": 0,
+  "Requirements": {
+    "Scope": "Company",
+    "RequirementTags": {
+      "items": [
+        "fp_finished_MercRelations5_success",
+        "MercRelations6_DateOk"
+      ],
+      "tagSetSourceFile": "Tags/CompanyTags"
+    },
+    "ExclusionTags": {
+      "items": [
+        "event_MercRelations6_open_seen",
+        "fp_finished_MercRelations6_success",
+        "MercRelations6_closed",
+        "timeline_3029_10_11"
+      ],
+      "tagSetSourceFile": "Tags/CompanyTags"
+    },
+    "RequirementComparisons": []
+  },
+  "AdditionalRequirements": [],
+  "AdditionalObjects": [],
+  "Options": [
+    {
+      "Description": {
+        "Id": "outcome_0",
+        "Name": "Accept the Offer",
+        "Details": "The contract to serve alongside the 12th Vegan Rangers - Delta Regiment is now available in the Palos system.",
+        "Icon": ""
+      },
+      "RequirementList": [],
+      "ResultSets": [
+        {
+          "Description": {
+            "Id": "outcome_0_0",
+            "Name": "Operation RAT - Wave 6: Deployment to Palos",
+            "Details": "The contract to serve alongside the 12th Vegan Rangers - Delta Regiment is now available in the Palos system.",
+            "Icon": ""
+          },
+          "Weight": 100,
+          "Results": [
+            {
+              "Scope": "Company",
+              "Requirements": null,
+              "AddedTags": {
+                "items": [
+                  "event_MercRelations6_open_seen",
+                  "MercRelations6_Active",
+                  "MercRelations6_DateOk"
+                ],
+                "tagSetSourceFile": "Tags/CompanyTags"
+              },
+              "RemovedTags": {
+                "items": null,
+                "tagSetSourceFile": ""
+              },
+              "Stats": null,
+              "Actions": null,
+              "ForceEvents": null,
+              "TemporaryResult": false,
+              "ResultDuration": 0
+            },
+            {
+              "Scope": "Company",
+              "Requirements": null,
+              "AddedTags": {
+                "items": null,
+                "tagSetSourceFile": ""
+              },
+              "RemovedTags": {
+                "items": null,
+                "tagSetSourceFile": ""
+              },
+              "Stats": null,
+              "Actions": [
+                {
+                  "Type": "System_AddFlashpoint",
+                  "value": "fp_lp4sw_MercRelations6",
+                  "valueConstant": null,
+                  "additionalValues": [
+                    "starsystemdef_Palos"
+                  ]
+                }
+              ],
+              "ForceEvents": null,
+              "TemporaryResult": false,
+              "ResultDuration": 0
+            }
+          ]
+        }
+      ],
+      "Requirements": {
+        "Scope": "Company",
+        "RequirementTags": {
+          "items": null,
+          "tagSetSourceFile": ""
+        },
+        "ExclusionTags": {
+          "items": null,
+          "tagSetSourceFile": ""
+        },
+        "RequirementComparisons": []
+      }
+    }
+  ],
+  "PublishState": "PUBLISHED",
+  "ValidationState": "UNTESTED",
+  "EventType": "NORMAL"
+}

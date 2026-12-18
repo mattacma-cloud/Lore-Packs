@@ -1,0 +1,18 @@
+{
+    "Description" : {
+        "Cost" : 0,
+        "Rarity" : 1,
+        "Purchasable" : false,
+        "Manufacturer" : "null",
+        "Model" : "null",
+        "UIName" : "null",
+        "Id" : "heraldrydef_liaoD1_PresLan",
+        "Name" : "Preston's Lancers",
+        "Details" : "This is the heraldry def for Preston's Lancers",
+        "Icon" : ""
+    },
+    "textureLogoID" : "uixTxrLogo_PresLan",
+    "primaryMechColorID" : "Green_03",
+    "secondaryMechColorID" : "BrightWhite_01",
+    "tertiaryMechColorID" : "Yellow_05"
+}

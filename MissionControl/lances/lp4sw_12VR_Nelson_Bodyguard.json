@@ -1,0 +1,98 @@
+{
+  "lanceKey": "lp4sw_12VR_Nelson_Bodyguard",
+  "lanceDefId": "Manual",
+  "lanceDifficultyAdjustment": 0,
+  "unitSpawnPointOverrideList": [
+    {
+      "unitType": "Mech",
+      "customHeraldryDefId": "heraldrydef_AEWA_12VR_Delta",
+      "customUnitName": "12th Vegan Rangers - Delta Regiment",
+      "unitDefId": "mechdef_blackknight_BL-7-KNT",
+      "unitTagSet": {
+        "items": []
+      },
+      "unitExcludedTagSet": {
+        "items": []
+      },
+      "spawnEffectTags": {
+        "items": []
+      },
+      "pilotDefId": "pilotDef_Nelson_Mitch",
+      "pilotTagSet": {
+        "items": []
+      },
+      "pilotExcludedTagSet": {
+        "items": []
+      }
+    },
+    {
+      "unitType": "Mech",
+      "customHeraldryDefId": "heraldrydef_AEWA_12VR_Delta",
+      "customUnitName": "12th Vegan Rangers - Delta Regiment",
+      "unitDefId": "mechdef_griffin_GRF-1N_fp_theRaid",
+      "unitTagSet": {
+        "items": []
+      },
+      "unitExcludedTagSet": {
+        "items": []
+      },
+      "spawnEffectTags": {
+        "items": []
+      },
+      "pilotDefId": "pilotDef_Sörensson_Brighid",
+      "pilotTagSet": {
+        "items": []
+      },
+      "pilotExcludedTagSet": {
+        "items": []
+      }
+    },
+    {
+      "unitType": "Mech",
+      "customHeraldryDefId": "heraldrydef_AEWA_12VR_Delta",
+      "customUnitName": "12th Vegan Rangers - Delta Regiment",
+      "unitDefId": "mechdef_phoenixhawk_PXH-1",
+      "unitTagSet": {
+        "items": []
+      },
+      "unitExcludedTagSet": {
+        "items": []
+      },
+      "spawnEffectTags": {
+        "items": []
+      },
+      "pilotDefId": "pilotDef_Bhattacharya_Galla",
+      "pilotTagSet": {
+        "items": []
+      },
+      "pilotExcludedTagSet": {
+        "items": []
+      }
+    },
+    {
+      "unitType": "Mech",
+      "customHeraldryDefId": "heraldrydef_AEWA_12VR_Delta",
+      "customUnitName": "12th Vegan Rangers - Delta Regiment",
+      "unitDefId": "mechdef_hunchback_HBK-4N",
+      "unitTagSet": {
+        "items": []
+      },
+      "unitExcludedTagSet": {
+        "items": []
+      },
+      "spawnEffectTags": {
+        "items": []
+      },
+      "pilotDefId": "pilotDef_Opara_Thales",
+      "pilotTagSet": {
+        "items": []
+      },
+      "pilotExcludedTagSet": {
+        "items": []
+      }
+    }
+  ],
+  "spawnEffectTags": {
+    "items": []
+  }
+}

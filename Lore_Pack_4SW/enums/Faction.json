@@ -379,6 +379,26 @@
             "IsCareerStartingDisplayFaction" : false,
             "IsStoryStartingDisplayFaction" : false,
             "HasAIBehaviorVariableScope" : false
+        },
+        {
+            "ID" : 12020,
+            "Name" : "LiaoD1_PresLan",
+            "FriendlyName" : "Preston's Lancers",
+            "Description" : "",
+            "FactionDefID" : "faction_LiaoD1_PresLan",
+            "IsRealFaction" : false,
+            "IsGreatHouse" : false,
+            "IsClan" : false,
+            "IsMercenary" : false,
+            "IsPirate" : false,
+            "DoesGainReputation" : false,
+            "CanAlly" : false,
+            "IsProceduralContractFaction" : false,
+            "IsCareerScoringFaction" : false,
+            "IsCareerIgnoredContractTarget" : false,
+            "IsCareerStartingDisplayFaction" : false,
+            "IsStoryStartingDisplayFaction" : false,
+            "HasAIBehaviorVariableScope" : false
         }
     ]
 }

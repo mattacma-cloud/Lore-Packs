@@ -1,0 +1,8 @@
+{
+  "lanceKey": "lp4sw_MercRelations5_M2_Enemy_Fire",
+  "lanceDefId": "lancedef_mech_d4_dynamic_smallLightMedFire",
+  "lanceDifficultyAdjustment": 0,
+  "spawnEffectTags": {
+    "items": []
+  }
+}

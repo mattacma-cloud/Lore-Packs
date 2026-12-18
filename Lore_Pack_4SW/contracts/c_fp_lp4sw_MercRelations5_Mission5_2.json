@@ -1,0 +1,849 @@
+{
+  "ID": "c_fp_lp4sw_MercRelations5_Mission5_2",
+  "contractName": "I Just Weied Myself",
+  "contractDisplayStyle": "BaseFlashpoint",
+  "difficulty": 2,
+  "weight": 1,
+  "scope": "STANDARD",
+  "finalDifficulty": 2,
+  "shortDescription": "This is not over yet, Commander, and it's going to get harder. There is more cleaning up to do and we still have the bioweapon threat. Get in there and take out the Cuirassiers as quickly as you can.",
+  "longDescription": "The worse thing about Colonel Nelson starting to respect us is that we have another very dangerous mission to get through.",
+  "salvagePotential": 4,
+  "requirementList": [],
+  "OnContractSuccessResults": [],
+  "OnContractFailureResults": [],
+  "contractType": "SimpleBattle",
+  "encounterPlayStyle": "SinglePlayer",
+  "maxNumberOfPlayerUnits": 8,
+  "lanceMinTonnage": -1,
+  "lanceMaxTonnage": 800,
+  "mechMinTonnages": [
+    -1,
+    -1,
+    -1,
+    -1
+  ],
+  "mechMaxTonnages": [
+    35,
+    45,
+    55,
+    65
+  ],
+  "mapMood": "AridDayWindy",
+  "startingFogOfWarVisibility": "Surveyed",
+  "contractObjectiveList": [
+    {
+      "contractObjective": {
+        "EncounterObjectGuid": "73275787-720a-4c33-9f20-953b1bbf48bd"
+      },
+      "title": "Destroy Enemy Units",
+      "description": "",
+      "isPrimary": true,
+      "forPlayer": "Player1",
+      "objectiveGuids": [
+        "d111d351-a666-4852-8e4b-a300d0cccc2d",
+        "0e2a07c1-e22a-47a7-a353-3e93ebcd7b47"
+      ]
+    }
+  ],
+  "objectiveList": [
+    {
+      "objective": {
+        "EncounterObjectGuid": "d111d351-a666-4852-8e4b-a300d0cccc2d"
+      },
+      "title": "Destroy Cuirassier Lance 01",
+      "description": "The primary objective to destroy the enemy lance. ",
+      "isPrimary": true,
+      "OnSuccessResults": [],
+      "OnFailureResults": []
+    },
+    {
+      "objective": {
+        "EncounterObjectGuid": "0e2a07c1-e22a-47a7-a353-3e93ebcd7b47"
+      },
+      "title": "Destroy Cuirassier Reinforcements",
+      "description": "An OPTIONAL primary objective to destroy the second enemy lance. ",
+      "isPrimary": true,
+      "OnSuccessResults": [],
+      "OnFailureResults": []
+    }
+  ],
+  "buildingList": [],
+  "chunkList": [
+    {
+      "name": "Chunk_Ambush (Bonus)",
+      "encounterChunk": {
+        "EncounterObjectGuid": "181d617b-02bc-4fd3-be25-d6d5cffb78de"
+      },
+      "enableChunkFromContract": false
+    }
+  ],
+  "cameraFocusHelperList": [
+    {
+      "name": "Spawner_PlayerLance",
+      "encounterObject": {
+        "EncounterObjectGuid": "76b654a6-4f2c-4a6f-86e6-d4cf868335fe"
+      }
+    },
+    {
+      "name": "Lance_Enemy_OpposingForce",
+      "encounterObject": {
+        "EncounterObjectGuid": "d9a28c08-abdb-42bb-a140-ad3927d1f8cf"
+      }
+    },
+    {
+      "name": "Lance_Enemy_Ambushers",
+      "encounterObject": {
+        "EncounterObjectGuid": "d3d75b1e-ace5-43e8-b037-79a2dd2b3d4e"
+      }
+    }
+  ],
+  "dialogueList": [
+    {
+      "dialogue": {
+        "EncounterObjectGuid": "73df8d9c-a274-48fd-98c9-2bd0d7860e83"
+      },
+      "name": "Dialogue_MissionStart",
+      "overrideDialogueBucketId": "",
+      "dialogueContent": [
+        {
+          "words": "Here we go again, Commander. More biohazards and more enemies than last time. You will have to be fast so our people are not put at an undue risk.",
+          "wordsColor": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          },
+          "selectedCastDefId": "castDef_DariusDefault",
+          "emote": "Default",
+          "audioName": "NONE",
+          "cameraFocusGuid": "",
+          "cameraDistance": "Far",
+          "cameraHeight": "Default",
+          "revealRadius": -1
+        },
+        {
+          "words": "Expect heavier oppositin this time.",
+          "wordsColor": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          },
+          "selectedCastDefId": "castDef_DariusDefault",
+          "emote": "Default",
+          "audioName": "NONE",
+          "cameraFocusGuid": "d9a28c08-abdb-42bb-a140-ad3927d1f8cf",
+          "cameraDistance": "Far",
+          "cameraHeight": "Default",
+          "revealRadius": -1
+        },
+        {
+          "words": "And don't forget to watch the clock!",
+          "wordsColor": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          },
+          "selectedCastDefId": "castDef_DariusDefault",
+          "emote": "Default",
+          "audioName": "NONE",
+          "cameraFocusGuid": "",
+          "cameraDistance": "Far",
+          "cameraHeight": "Default",
+          "revealRadius": -1
+        }
+      ]
+    },
+    {
+      "dialogue": {
+        "EncounterObjectGuid": "4011a4c3-cba2-4d22-b2b3-3b19a3297ab9"
+      },
+      "name": "Dialogue_MissionSuccess",
+      "overrideDialogueBucketId": "",
+      "dialogueContent": [
+        {
+          "words": "That's a wrap, Commander. Get everyone back for decon as fast as possible.",
+          "wordsColor": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          },
+          "selectedCastDefId": "castDef_DariusDefault",
+          "emote": "Default",
+          "audioName": "NONE",
+          "cameraFocusGuid": "",
+          "cameraDistance": "Far",
+          "cameraHeight": "Default",
+          "revealRadius": -1
+        }
+      ]
+    },
+    {
+      "dialogue": {
+        "EncounterObjectGuid": "d3d33d95-9ed7-4686-b9eb-954ebe51cc02"
+      },
+      "name": "Dialogue_MissionFailure",
+      "overrideDialogueBucketId": "",
+      "dialogueContent": [
+        {
+          "words": "We've lost this one, the important thing is getting everyone home and checked out as fast as possible.",
+          "wordsColor": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          },
+          "selectedCastDefId": "castDef_DariusDefault",
+          "emote": "Default",
+          "audioName": "NONE",
+          "cameraFocusGuid": "",
+          "cameraDistance": "Far",
+          "cameraHeight": "Default",
+          "revealRadius": -1
+        }
+      ]
+    },
+    {
+      "dialogue": {
+        "EncounterObjectGuid": "33166b96-5af2-4724-b970-7884ec41ffd0"
+      },
+      "name": "Dialogue_AmbushWarning",
+      "overrideDialogueBucketId": "DialogBucketDef_Universal_HostilesInbound",
+      "dialogueContent": [
+        {
+          "words": "",
+          "wordsColor": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          },
+          "selectedCastDefId": "castDef_DariusDefault",
+          "emote": "Default",
+          "audioName": "NONE",
+          "cameraFocusGuid": "",
+          "cameraDistance": "Far",
+          "cameraHeight": "Default",
+          "revealRadius": -1
+        }
+      ]
+    },
+    {
+      "dialogue": {
+        "EncounterObjectGuid": "b20e0007-5a22-4c02-9a02-222222222207"
+      },
+      "name": "Dialogue_BioWound_Round7",
+      "overrideDialogueBucketId": "",
+      "dialogueContent": [
+        {
+          "words": "Commander, the bioweapons are starting to affect our pilots. You need to get a move on.",
+          "wordsColor": { "r": 1, "g": 1, "b": 1, "a": 1 },
+          "selectedCastDefId": "castDef_DariusDefault",
+          "emote": "Default",
+          "audioName": "NONE",
+          "cameraFocusGuid": "",
+          "cameraDistance": "Far",
+          "cameraHeight": "Default",
+          "revealRadius": -1
+        }
+      ]
+    },
+    {
+      "dialogue": {
+        "EncounterObjectGuid": "b20e0014-5a22-4c02-9a02-222222222214"
+      },
+      "name": "Dialogue_BioWound_Round14",
+      "overrideDialogueBucketId": "",
+      "dialogueContent": [
+        {
+          "words": "Commander, the effects of the biopweapons on our people are becoming serious. You cannot take much more time without putting their lives at risk.",
+          "wordsColor": { "r": 1, "g": 1, "b": 1, "a": 1 },
+          "selectedCastDefId": "castDef_DariusDefault",
+          "emote": "Default",
+          "audioName": "NONE",
+          "cameraFocusGuid": "",
+          "cameraDistance": "Far",
+          "cameraHeight": "Default",
+          "revealRadius": -1
+        }
+      ]
+    },
+    {
+      "dialogue": {
+        "EncounterObjectGuid": "b20e0021-5a22-4c02-9a02-222222222221"
+      },
+      "name": "Dialogue_BioWound_Round21",
+      "overrideDialogueBucketId": "",
+      "dialogueContent": [
+        {
+          "words": "Commander, the biopweapon poisoing is becoming critical, you have to get our people out of there now!",
+          "wordsColor": { "r": 1, "g": 1, "b": 1, "a": 1 },
+          "selectedCastDefId": "castDef_DariusDefault",
+          "emote": "Default",
+          "audioName": "NONE",
+          "cameraFocusGuid": "",
+          "cameraDistance": "Far",
+          "cameraHeight": "Default",
+          "revealRadius": -1
+        }
+      ]
+    }
+  ],
+  "disableNegotations": false,
+  "disableLanceConfiguration": false,
+  "disableCancelButton": false,
+  "disableAfterAction": false,
+  "contractRewardOverride": 200000,
+  "travelOnly": false,
+  "useTravelCostPenalty": false,
+  "usesExpiration": false,
+  "expirationTimeOverride": -1,
+  "negotiatedSalary": 0.5,
+  "negotiatedSalvage": 0.5,
+  "player1Team": {
+    "encounterLayerData": {
+      "EncounterObjectGuid": "dbf0f09c-1f0f-414c-b88d-508ca57f201d"
+    },
+    "teamGuid": "bf40fd39-ccf9-47c4-94a6-061809681140",
+    "teamName": "Player 1",
+    "faction": "Player1sMercUnit",
+    "teamLeaderCastDefId": "castDef_TeamLeader_Current",
+    "lanceOverrideList": [
+      {
+        "lanceSpawner": {
+          "EncounterObjectGuid": "76b654a6-4f2c-4a6f-86e6-d4cf868335fe"
+        },
+        "name": "Spawner_PlayerLance",
+        "lanceDefId": "Manual",
+        "lanceTagSet": {
+          "items": null,
+          "tagSetSourceFile": ""
+        },
+        "lanceExcludedTagSet": {
+          "items": null,
+          "tagSetSourceFile": "Tags/LanceTags"
+        },
+        "spawnEffectTags": {
+          "items": null,
+          "tagSetSourceFile": "Tags/SpawnEffectTags"
+        },
+        "lanceDifficultyAdjustment": 0,
+        "selectedLanceDefId": null,
+        "selectedLanceDifficulty": 0,
+        "unitSpawnPointOverrideList": [
+          {
+            "unitSpawnPoint": {
+              "EncounterObjectGuid": "ec9d2280-ca9a-4d90-8a20-963d8a4c0a39"
+            },
+            "customUnitName": null,
+            "unitType": "Mech",
+            "unitDefId": "mechDef_None",
+            "unitTagSet": {
+              "items": null,
+              "tagSetSourceFile": ""
+            },
+            "unitExcludedTagSet": {
+              "items": null,
+              "tagSetSourceFile": "Tags/UnitTags"
+            },
+            "spawnEffectTags": {
+              "items": null,
+              "tagSetSourceFile": "Tags/SpawnEffectTags"
+            },
+            "pilotDefId": "pilot_default",
+            "pilotTagSet": {
+              "items": null,
+              "tagSetSourceFile": ""
+            },
+            "pilotExcludedTagSet": {
+              "items": null,
+              "tagSetSourceFile": "Tags/PilotTags"
+            },
+            "selectedUnitType": "UNDEFINED",
+            "selectedUnitDefId": null,
+            "selectedPilotDefId": null
+          },
+          {
+            "unitSpawnPoint": {
+              "EncounterObjectGuid": "ebc06b6a-c5a8-4165-95ce-480bcf335570"
+            },
+            "customUnitName": null,
+            "unitType": "Mech",
+            "unitDefId": "mechDef_None",
+            "unitTagSet": {
+              "items": null,
+              "tagSetSourceFile": ""
+            },
+            "unitExcludedTagSet": {
+              "items": null,
+              "tagSetSourceFile": "Tags/UnitTags"
+            },
+            "spawnEffectTags": {
+              "items": null,
+              "tagSetSourceFile": "Tags/SpawnEffectTags"
+            },
+            "pilotDefId": "pilot_default",
+            "pilotTagSet": {
+              "items": null,
+              "tagSetSourceFile": ""
+            },
+            "pilotExcludedTagSet": {
+              "items": null,
+              "tagSetSourceFile": "Tags/PilotTags"
+            },
+            "selectedUnitType": "UNDEFINED",
+            "selectedUnitDefId": null,
+            "selectedPilotDefId": null
+          },
+          {
+            "unitSpawnPoint": {
+              "EncounterObjectGuid": "d50f1e9d-0a0b-4dc8-9a06-a33233aaa8a1"
+            },
+            "customUnitName": null,
+            "unitType": "Mech",
+            "unitDefId": "mechDef_None",
+            "unitTagSet": {
+              "items": null,
+              "tagSetSourceFile": ""
+            },
+            "unitExcludedTagSet": {
+              "items": null,
+              "tagSetSourceFile": "Tags/UnitTags"
+            },
+            "spawnEffectTags": {
+              "items": null,
+              "tagSetSourceFile": "Tags/SpawnEffectTags"
+            },
+            "pilotDefId": "pilot_default",
+            "pilotTagSet": {
+              "items": null,
+              "tagSetSourceFile": ""
+            },
+            "pilotExcludedTagSet": {
+              "items": null,
+              "tagSetSourceFile": "Tags/PilotTags"
+            },
+            "selectedUnitType": "UNDEFINED",
+            "selectedUnitDefId": null,
+            "selectedPilotDefId": null
+          },
+          {
+            "unitSpawnPoint": {
+              "EncounterObjectGuid": "461141c2-f956-49a5-b2c6-6f951b957a94"
+            },
+            "customUnitName": null,
+            "unitType": "Mech",
+            "unitDefId": "mechDef_None",
+            "unitTagSet": {
+              "items": null,
+              "tagSetSourceFile": ""
+            },
+            "unitExcludedTagSet": {
+              "items": null,
+              "tagSetSourceFile": "Tags/UnitTags"
+            },
+            "spawnEffectTags": {
+              "items": null,
+              "tagSetSourceFile": "Tags/SpawnEffectTags"
+            },
+            "pilotDefId": "pilot_default",
+            "pilotTagSet": {
+              "items": null,
+              "tagSetSourceFile": ""
+            },
+            "pilotExcludedTagSet": {
+              "items": null,
+              "tagSetSourceFile": "Tags/PilotTags"
+            },
+            "selectedUnitType": "UNDEFINED",
+            "selectedUnitDefId": null,
+            "selectedPilotDefId": null
+          }
+        ]
+      }
+    ]
+  },
+  "player2Team": {
+    "encounterLayerData": {
+      "EncounterObjectGuid": "dbf0f09c-1f0f-414c-b88d-508ca57f201d"
+    },
+    "teamGuid": "757173dd-b4e1-4bb5-9bee-d78e623cc867",
+    "teamName": "Player 2",
+    "faction": "Player2sMercUnit",
+    "teamLeaderCastDefId": "castDef_TeamLeader_Current",
+    "lanceOverrideList": []
+  },
+  "employerTeam": {
+    "encounterLayerData": {
+      "EncounterObjectGuid": "dbf0f09c-1f0f-414c-b88d-508ca57f201d"
+    },
+    "teamGuid": "ecc8d4f2-74b4-465d-adf6-84445e5dfc230",
+    "teamName": "Employer",
+    "faction": "AEWA_12VR_Delta",
+    "teamLeaderCastDefId": "castDef_TeamLeader_Current",
+    "lanceOverrideList": []
+  },
+  "targetTeam": {
+    "encounterLayerData": {
+      "EncounterObjectGuid": "dbf0f09c-1f0f-414c-b88d-508ca57f201d"
+    },
+    "teamGuid": "be77cadd-e245-4240-a93e-b99cc98902a5",
+    "teamName": "Target",
+    "faction": "LiaoC4_AEWA_SC",
+    "teamLeaderCastDefId": "castDef_TeamLeader_Current",
+    "lanceOverrideList": [
+      {
+        "lanceSpawner": {
+          "EncounterObjectGuid": "d9a28c08-abdb-42bb-a140-ad3927d1f8cf"
+        },
+        "name": "Lance_Enemy_OpposingForce",
+        "lanceDefId": "lancedef_mech_d4_dynamic_lightMedSupport",
+        "lanceTagSet": {
+          "items": [
+            "lance_type_battle"
+          ],
+          "tagSetSourceFile": "Tags/LanceTags"
+        },
+        "lanceExcludedTagSet": {
+          "items": null,
+          "tagSetSourceFile": "Tags/LanceTags"
+        },
+        "spawnEffectTags": {
+          "items": null,
+          "tagSetSourceFile": "Tags/SpawnEffectTags"
+        },
+        "lanceDifficultyAdjustment": 0,
+        "selectedLanceDefId": null,
+        "selectedLanceDifficulty": 0,
+        "unitSpawnPointOverrideList": [
+          {
+            "unitSpawnPoint": {
+              "EncounterObjectGuid": "9e2d0fed-3d92-42ee-92d0-2cc595709f2a"
+            },
+            "customUnitName": "Sung's Cuirassiers",
+            "unitType": "Mech",
+            "unitDefId": "mechDef_InheritLance",
+            "unitTagSet": {
+              "items": null,
+              "tagSetSourceFile": "Tags/EncounterTags"
+            },
+            "unitExcludedTagSet": {
+              "items": null,
+              "tagSetSourceFile": "Tags/UnitTags"
+            },
+            "spawnEffectTags": {
+              "items": null,
+              "tagSetSourceFile": "Tags/SpawnEffectTags"
+            },
+            "pilotDefId": "pilot_default",
+            "pilotTagSet": {
+              "items": null,
+              "tagSetSourceFile": ""
+            },
+            "pilotExcludedTagSet": {
+              "items": null,
+              "tagSetSourceFile": "Tags/PilotTags"
+            },
+            "selectedUnitType": "UNDEFINED",
+            "selectedUnitDefId": null,
+            "selectedPilotDefId": null,
+            "customHeraldryDefId": "heraldrydef_liaoC4_AEWA_SunCur"
+          },
+          {
+            "unitSpawnPoint": {
+              "EncounterObjectGuid": "e3e34fc2-c664-42ab-920b-6002c058ac55"
+            },
+            "customUnitName": "Sung's Cuirassiers",
+            "unitType": "Mech",
+            "unitDefId": "mechDef_InheritLance",
+            "unitTagSet": {
+              "items": null,
+              "tagSetSourceFile": "Tags/EncounterTags"
+            },
+            "unitExcludedTagSet": {
+              "items": null,
+              "tagSetSourceFile": "Tags/UnitTags"
+            },
+            "spawnEffectTags": {
+              "items": null,
+              "tagSetSourceFile": "Tags/SpawnEffectTags"
+            },
+            "pilotDefId": "pilot_default",
+            "pilotTagSet": {
+              "items": null,
+              "tagSetSourceFile": ""
+            },
+            "pilotExcludedTagSet": {
+              "items": null,
+              "tagSetSourceFile": "Tags/PilotTags"
+            },
+            "selectedUnitType": "UNDEFINED",
+            "selectedUnitDefId": null,
+            "selectedPilotDefId": null,
+            "customHeraldryDefId": "heraldrydef_liaoC4_AEWA_SunCur"
+          },
+          {
+            "unitSpawnPoint": {
+              "EncounterObjectGuid": "ab9e2bfb-f6c4-4b4b-b540-957dcfc48a27"
+            },
+            "customUnitName": "Sung's Cuirassiers",
+            "unitType": "Mech",
+            "unitDefId": "mechDef_InheritLance",
+            "unitTagSet": {
+              "items": null,
+              "tagSetSourceFile": "Tags/EncounterTags"
+            },
+            "unitExcludedTagSet": {
+              "items": null,
+              "tagSetSourceFile": "Tags/UnitTags"
+            },
+            "spawnEffectTags": {
+              "items": null,
+              "tagSetSourceFile": "Tags/SpawnEffectTags"
+            },
+            "pilotDefId": "pilot_default",
+            "pilotTagSet": {
+              "items": null,
+              "tagSetSourceFile": ""
+            },
+            "pilotExcludedTagSet": {
+              "items": null,
+              "tagSetSourceFile": "Tags/PilotTags"
+            },
+            "selectedUnitType": "UNDEFINED",
+            "selectedUnitDefId": null,
+            "selectedPilotDefId": null,
+            "customHeraldryDefId": "heraldrydef_liaoC4_AEWA_SunCur"
+          },
+          {
+            "unitSpawnPoint": {
+              "EncounterObjectGuid": "f46b3021-803a-41ed-87e0-1b8cb86663b8"
+            },
+            "customUnitName": "Sung's Cuirassiers",
+            "unitType": "Mech",
+            "unitDefId": "mechDef_InheritLance",
+            "unitTagSet": {
+              "items": null,
+              "tagSetSourceFile": "Tags/EncounterTags"
+            },
+            "unitExcludedTagSet": {
+              "items": null,
+              "tagSetSourceFile": "Tags/UnitTags"
+            },
+            "spawnEffectTags": {
+              "items": null,
+              "tagSetSourceFile": "Tags/SpawnEffectTags"
+            },
+            "pilotDefId": "pilot_default",
+            "pilotTagSet": {
+              "items": null,
+              "tagSetSourceFile": ""
+            },
+            "pilotExcludedTagSet": {
+              "items": null,
+              "tagSetSourceFile": "Tags/PilotTags"
+            },
+            "selectedUnitType": "UNDEFINED",
+            "selectedUnitDefId": null,
+            "selectedPilotDefId": null,
+            "customHeraldryDefId": "heraldrydef_liaoC4_AEWA_SunCur"
+          }
+        ]
+      },
+      {
+        "lanceSpawner": {
+          "EncounterObjectGuid": "d3d75b1e-ace5-43e8-b037-79a2dd2b3d4e"
+        },
+        "name": "Lance_Enemy_Ambushers",
+        "lanceDefId": "Manual",
+        "lanceTagSet": {
+          "items": [
+            "lance_type_support"
+          ],
+          "tagSetSourceFile": "Tags/LanceTags"
+        },
+        "lanceExcludedTagSet": {
+          "items": null,
+          "tagSetSourceFile": "Tags/LanceTags"
+        },
+        "spawnEffectTags": {
+          "items": null,
+          "tagSetSourceFile": "Tags/SpawnEffectTags"
+        },
+        "lanceDifficultyAdjustment": 0,
+        "selectedLanceDefId": null,
+        "selectedLanceDifficulty": 0,
+        "unitSpawnPointOverrideList": [
+          {
+            "unitSpawnPoint": {
+              "EncounterObjectGuid": "d7109e5f-7e09-4a9d-98a7-a0bf651532e6"
+            },
+            "customUnitName": null,
+            "unitType": "Mech",
+            "unitDefId": "mechDef_None",
+            "unitTagSet": {
+              "items": null,
+              "tagSetSourceFile": "Tags/EncounterTags"
+            },
+            "unitExcludedTagSet": {
+              "items": null,
+              "tagSetSourceFile": "Tags/UnitTags"
+            },
+            "spawnEffectTags": {
+              "items": null,
+              "tagSetSourceFile": "Tags/SpawnEffectTags"
+            },
+            "pilotDefId": "pilot_default",
+            "pilotTagSet": {
+              "items": null,
+              "tagSetSourceFile": ""
+            },
+            "pilotExcludedTagSet": {
+              "items": null,
+              "tagSetSourceFile": "Tags/PilotTags"
+            },
+            "selectedUnitType": "UNDEFINED",
+            "selectedUnitDefId": null,
+            "selectedPilotDefId": null
+          },
+          {
+            "unitSpawnPoint": {
+              "EncounterObjectGuid": "bdb37cd1-dff5-4740-b361-d5d1aebfd452"
+            },
+            "customUnitName": null,
+            "unitType": "Mech",
+            "unitDefId": "mechDef_None",
+            "unitTagSet": {
+              "items": null,
+              "tagSetSourceFile": "Tags/EncounterTags"
+            },
+            "unitExcludedTagSet": {
+              "items": null,
+              "tagSetSourceFile": "Tags/UnitTags"
+            },
+            "spawnEffectTags": {
+              "items": null,
+              "tagSetSourceFile": "Tags/SpawnEffectTags"
+            },
+            "pilotDefId": "pilot_default",
+            "pilotTagSet": {
+              "items": null,
+              "tagSetSourceFile": ""
+            },
+            "pilotExcludedTagSet": {
+              "items": null,
+              "tagSetSourceFile": "Tags/PilotTags"
+            },
+            "selectedUnitType": "UNDEFINED",
+            "selectedUnitDefId": null,
+            "selectedPilotDefId": null
+          },
+          {
+            "unitSpawnPoint": {
+              "EncounterObjectGuid": "5a7f08f5-3ceb-467e-b857-b3fc1874d016"
+            },
+            "customUnitName": null,
+            "unitType": "Mech",
+            "unitDefId": "mechDef_None",
+            "unitTagSet": {
+              "items": null,
+              "tagSetSourceFile": "Tags/EncounterTags"
+            },
+            "unitExcludedTagSet": {
+              "items": null,
+              "tagSetSourceFile": "Tags/UnitTags"
+            },
+            "spawnEffectTags": {
+              "items": null,
+              "tagSetSourceFile": "Tags/SpawnEffectTags"
+            },
+            "pilotDefId": "pilot_default",
+            "pilotTagSet": {
+              "items": null,
+              "tagSetSourceFile": ""
+            },
+            "pilotExcludedTagSet": {
+              "items": null,
+              "tagSetSourceFile": "Tags/PilotTags"
+            },
+            "selectedUnitType": "UNDEFINED",
+            "selectedUnitDefId": null,
+            "selectedPilotDefId": null
+          },
+          {
+            "unitSpawnPoint": {
+              "EncounterObjectGuid": "938ab06b-304b-4f45-ba86-abcaa0fe01c5"
+            },
+            "customUnitName": null,
+            "unitType": "Mech",
+            "unitDefId": "mechDef_None",
+            "unitTagSet": {
+              "items": null,
+              "tagSetSourceFile": "Tags/EncounterTags"
+            },
+            "unitExcludedTagSet": {
+              "items": null,
+              "tagSetSourceFile": "Tags/UnitTags"
+            },
+            "spawnEffectTags": {
+              "items": null,
+              "tagSetSourceFile": "Tags/SpawnEffectTags"
+            },
+            "pilotDefId": "pilot_default",
+            "pilotTagSet": {
+              "items": null,
+              "tagSetSourceFile": ""
+            },
+            "pilotExcludedTagSet": {
+              "items": null,
+              "tagSetSourceFile": "Tags/PilotTags"
+            },
+            "selectedUnitType": "UNDEFINED",
+            "selectedUnitDefId": null,
+            "selectedPilotDefId": null
+          }
+        ]
+      }
+    ]
+  },
+  "targetsAllyTeam": {
+    "encounterLayerData": {
+      "EncounterObjectGuid": "dbf0f09c-1f0f-414c-b88d-508ca57f201d"
+    },
+    "teamGuid": "31151ed6-cfc2-467e-98c4-9ae5bea784cf",
+    "teamName": "Target's Ally",
+    "faction": "INVALID_UNSET",
+    "teamLeaderCastDefId": "castDef_TeamLeader_Current",
+    "lanceOverrideList": []
+  },
+  "neutralToAllTeam": {
+    "encounterLayerData": {
+      "EncounterObjectGuid": "dbf0f09c-1f0f-414c-b88d-508ca57f201d"
+    },
+    "teamGuid": "61612bb3-abf9-4586-952a-0559fa9dcd75",
+    "teamName": "Neutral to All",
+    "faction": "INVALID_UNSET",
+    "teamLeaderCastDefId": "castDef_TeamLeader_Current",
+    "lanceOverrideList": []
+  },
+  "hostileToAllTeam": {
+    "encounterLayerData": {
+      "EncounterObjectGuid": "dbf0f09c-1f0f-414c-b88d-508ca57f201d"
+    },
+    "teamGuid": "3c9f3a20-ab03-4bcb-8ab6-b1ef0442bbf0",
+    "teamName": "Hostile to All",
+    "faction": "INVALID_UNSET",
+    "teamLeaderCastDefId": "castDef_TeamLeader_Current",
+    "lanceOverrideList": []
+  },
+  "excludedFromProceduralGeneration": true,
+  "representativeCastDefIDOverride": "castDef_Mercenaries_12VRDR_Mitch_Nelson",
+  "missionSuccessStatementOverride": "You've proved yourself again, Commander. I hope this becomes habit forming.",
+  "badFaithStatementOverride": "I should have known you only had one good fight in you.",
+  "goodFaithStatementOverride": "No one can really expect amateurs to consistently perform at this level.",
+  "limitFlashpointDrop": false,
+  "respectFourDropLimit": false
+}

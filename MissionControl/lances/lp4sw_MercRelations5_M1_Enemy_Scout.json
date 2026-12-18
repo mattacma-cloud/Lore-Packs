@@ -1,0 +1,8 @@
+{
+  "lanceKey": "lp4sw_MercRelations5_M1_Enemy_Scout",
+  "lanceDefId": "lancedef_mech_d4_dynamic_smallMedScout",
+  "lanceDifficultyAdjustment": 0,
+  "spawnEffectTags": {
+    "items": []
+  }
+}
