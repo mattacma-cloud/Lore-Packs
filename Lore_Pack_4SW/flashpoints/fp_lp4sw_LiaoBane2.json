@@ -48,7 +48,8 @@
       "RequirementTags": {
         "items": [
           "fp_finished_LiaoBane_success",
-          "LiaoBane2_Active"
+          "LiaoBane2_Active",
+          "timeline_3028_09_18"
         ],
         "tagSetSourceFile": "Tags/CompanyTags"
       },

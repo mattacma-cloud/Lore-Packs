@@ -11,7 +11,8 @@
     "Scope": "Company",
     "RequirementTags": {
       "items": [
-        "MercRelations6_Active"
+        "MercRelations6_Active",
+        "timeline_3029_10_11"
       ],
       "tagSetSourceFile": "Tags/CompanyTags"
     },

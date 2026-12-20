@@ -11,7 +11,8 @@
     "Scope": "Company",
     "RequirementTags": {
       "items": [
-        "FoxTikonov4_Active"
+        "FoxTikonov4_Active",
+        "timeline_3029_06_24"
       ],
       "tagSetSourceFile": "Tags/CompanyTags"
     },

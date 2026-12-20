@@ -12,7 +12,8 @@
     "RequirementTags": {
       "items": [
         "fp_choice_OpRat4DLC",
-        "fp_finished_AEWA"
+        "fp_finished_AEWA",
+        "timeline_3028_08_01"
       ],
       "tagSetSourceFile": "Tags/CompanyTags"
     },

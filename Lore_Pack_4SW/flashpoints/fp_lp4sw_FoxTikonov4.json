@@ -48,7 +48,8 @@
       "RequirementTags": {
         "items": [
           "fp_finished_FoxTikonov3_success",
-          "FoxTikonov4_Active"
+          "FoxTikonov4_Active",
+          "timeline_3029_04_24"
         ],
         "tagSetSourceFile": "Tags/CompanyTags"
       },

@@ -10,9 +10,10 @@
   "Requirements": {
     "Scope": "Company",
     "RequirementTags": {
-      "items": [
-        "fp_choice_OpRat3DG",
-        "fp_finished_ChargeGuard3_success"
+      "items": [
+        "fp_choice_OpRat3DG",
+        "fp_finished_ChargeGuard3_success",
+        "timeline_3029_01_12"
       ],
       "tagSetSourceFile": "Tags/CompanyTags"
     },

@@ -10,10 +10,11 @@
   "Requirements": {
     "Scope": "Company",
     "RequirementTags": {
-      "items": [
-        "fp_choice_OpRat33AH",
-        "fp_finished_LiaoBane3_success",
-        "LiaoBane4_DateOk"
+      "items": [
+        "fp_choice_OpRat33AH",
+        "fp_finished_LiaoBane3_success",
+        "LiaoBane4_DateOk",
+        "timeline_3029_01_12"
       ],
       "tagSetSourceFile": "Tags/CompanyTags"
     },

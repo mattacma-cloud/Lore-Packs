@@ -387,7 +387,9 @@
           "Requirements": {
             "Scope": "Company",
             "RequirementTags": {
-              "items": [],
+              "items": [
+                "FoxTikonov4_DateOk"
+              ],
               "tagSetSourceFile": "Tags/CompanyTags"
             },
             "ExclusionTags": {

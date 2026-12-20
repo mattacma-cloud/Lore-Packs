@@ -10,8 +10,11 @@
   "Requirements": {
     "Scope": "Company",
     "RequirementTags": {
-      "items": null,
-      "tagSetSourceFile": ""
+      "items": [
+        "FoxTikonov3_Active",
+        "timeline_3029_03_12"
+      ],
+      "tagSetSourceFile": "Tags/CompanyTags"
     },
     "ExclusionTags": {
       "items": [

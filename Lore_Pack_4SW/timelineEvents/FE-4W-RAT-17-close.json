@@ -10,10 +10,11 @@
   "Requirements": {
     "Scope": "Company",
     "RequirementTags": {
-      "items": [
-        "ChargeGuard4_Active"
+      "items": [
+        "ChargeGuard4_Active",
+        "timeline_3029_03_12"
       ],
-      "tagSetSourceFile": ""
+      "tagSetSourceFile": "Tags/CompanyTags"
     },
     "ExclusionTags": {
       "items": [

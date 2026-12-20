@@ -12,7 +12,8 @@
     "RequirementTags": {
       "items": [
         "fp_finished_ChargeGuard_success",
-        "ChargeGuard2_DateOk"
+        "ChargeGuard2_DateOk",
+        "timeline_3028_09_18"
       ],
       "tagSetSourceFile": "Tags/CompanyTags"
     },

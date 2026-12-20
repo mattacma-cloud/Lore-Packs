@@ -48,7 +48,8 @@
       "RequirementTags": {
         "items": [
           "fp_finished_MercRelations_success",
-          "MercRelations2_Active"
+          "MercRelations2_Active",
+          "timeline_3028_09_18"
         ],
         "tagSetSourceFile": "Tags/CompanyTags"
       },

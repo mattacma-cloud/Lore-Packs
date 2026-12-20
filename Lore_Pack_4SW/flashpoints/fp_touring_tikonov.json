@@ -51,7 +51,8 @@
                              "Scope":  "Company",
                              "RequirementTags":  {
                                                      "items":  [
-                                                                   "touring_tikonov_available"
+                                                                   "touring_tikonov_available",
+                                                                   "timeline_3028_04_14"
                                                                ],
                                                      "tagSetSourceFile":  "Tags/CompanyTags"
                                                  },

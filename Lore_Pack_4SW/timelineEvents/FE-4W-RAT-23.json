@@ -12,7 +12,8 @@
     "RequirementTags": {
       "items": [
         "fp_finished_MercRelations3_success",
-        "MercRelations4_DateOk"
+        "MercRelations4_DateOk",
+        "timeline_3029_01_12"
       ],
       "tagSetSourceFile": "Tags/CompanyTags"
     },

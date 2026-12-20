@@ -10,8 +10,10 @@
     "Requirements":  {
                          "Scope":  "Company",
                          "RequirementTags":  {
-                                                 "items":  null,
-                                                 "tagSetSourceFile":  ""
+                                                 "items":  [
+                                                   "timeline_3028_04_14"
+                                                 ],
+                                                 "tagSetSourceFile":  "Tags/CompanyTags"
                                              },
                          "ExclusionTags":  {
                                                "items":  [

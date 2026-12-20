@@ -12,7 +12,8 @@
     "RequirementTags": {
       "items": [
         "fp_finished_LiaoBane_success",
-        "LiaoBane2_DateOk"
+        "LiaoBane2_DateOk",
+        "timeline_3028_09_18"
       ],
       "tagSetSourceFile": "Tags/CompanyTags"
     },

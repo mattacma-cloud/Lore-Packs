@@ -10,8 +10,9 @@
   "Requirements": {
     "Scope": "Company",
     "RequirementTags": {
-      "items": [
-        "fp_choice_OpRat3DG"
+      "items": [
+        "fp_choice_OpRat3DG",
+        "timeline_3028_11_11"
       ],
       "tagSetSourceFile": "Tags/CompanyTags"
     },

@@ -12,7 +12,8 @@
     "RequirementTags": {
       "items": [
         "fp_choice_OpRat7CL",
-        "fp_finished_FoxTikonov2_success"
+        "fp_finished_FoxTikonov2_success",
+        "timeline_3029_01_12"
       ],
       "tagSetSourceFile": "Tags/CompanyTags"
     },
